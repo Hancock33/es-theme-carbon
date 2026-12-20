@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="352" viewBox="0 0 1500 600">
+<g fill="none" stroke="#f4f4f4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<!-- left joy-con -->
+<path d="M222 22H132A112 112 0 0 0 20 134V466A112 112 0 0 0 132 578H222Z"/>
+<path d="M60 70Q90 34 140 30"/>
+<path d="M140 80H168"/>
+<circle cx="118" cy="178" r="50"/><circle cx="118" cy="178" r="40"/>
+<circle cx="118" cy="292" r="22"/><path d="M110 296L118 284L126 296Z"/>
+<circle cx="118" cy="392" r="22"/><path d="M110 388L118 400L126 388Z"/>
+<circle cx="68" cy="342" r="22"/><path d="M72 334L60 342L72 350Z"/>
+<circle cx="168" cy="342" r="22"/><path d="M164 334L176 342L164 350Z"/>
+<rect x="150" y="462" width="28" height="28" rx="4"/><circle cx="164" cy="476" r="8"/>
+<!-- console -->
+<rect x="226" y="18" width="1048" height="564" rx="16"/>
+<rect x="250" y="38" width="1000" height="524" rx="10"/>
+<rect x="276" y="56" width="948" height="488" rx="4"/>
+<path d="M330 18V10H400V18M420 18V10H470V18"/>
+<path d="M300 570H380"/>
+<!-- right joy-con -->
+<path d="M1278 22H1368A112 112 0 0 1 1480 134V466A112 112 0 0 1 1368 578H1278Z"/>
+<path d="M1440 70Q1410 34 1360 30"/>
+<path d="M1332 80H1360M1346 66V94"/>
+<circle cx="1382" cy="128" r="22"/><path d="M1376 120L1388 136M1388 120L1376 136"/>
+<circle cx="1382" cy="228" r="22"/><path d="M1377 220V236H1384A4 4 0 0 0 1384 228H1377M1377 220H1383A4 4 0 0 1 1383 228"/>
+<circle cx="1332" cy="178" r="22"/><path d="M1326 170L1332 178L1338 170M1332 178V188"/>
+<circle cx="1432" cy="178" r="22"/><path d="M1425 188L1432 168L1439 188M1428 181H1436"/>
+<circle cx="1382" cy="342" r="50"/><circle cx="1382" cy="342" r="40"/>
+<circle cx="1336" cy="462" r="16"/><path d="M1328 466V458L1336 452L1344 458V466Z"/>
+<circle cx="1336" cy="516" r="16"/><path d="M1341 510A8 8 0 1 0 1341 522"/>
+</g>
+</svg>
