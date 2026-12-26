@@ -19,6 +19,7 @@ Changelog
 =========
 ===12/06/2021===
 forked from fabricecaruso master and images from Launchbox Nostalgia theme. Credits to Viking and dragon57
+Console images in art/consoles are largely from the RetroArch "Systematic" icon theme by baxysquare and the libretro contributors (https://github.com/libretro/retroarch-assets/tree/master/xmb/systematic), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Some have been renamed.
 
 ===08/16/2016===
 Added Super Grafx
